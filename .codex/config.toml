@@ -1,0 +1,18 @@
+# .codex/config.toml
+
+# Let Codex edit files only inside the current workspace.
+sandbox_mode = "workspace-write"
+
+# Ask when Codex needs to go beyond the sandbox boundary.
+approval_policy = "on-request"
+
+# Keep search safe and cached by default.
+web_search = "cached"
+
+# Use more reasoning for code + math tasks.
+model_reasoning_effort = "high"
+
+[features]
+hooks = true
+multi_agent = true
+shell_snapshot = true
